@@ -36,6 +36,8 @@ export interface ClientGroup {
 }
 
 export const SITE_INFO = {
+  siteTitle: "UNN Timbertech",
+  siteTagline: "UNN Timbertech",
   companyName: "UNN Timbertech Pvt. Ltd.",
   shortName: "UNN Timbertech",
   brandUpper: "UNN TIMBERTECH PVT. LTD.",

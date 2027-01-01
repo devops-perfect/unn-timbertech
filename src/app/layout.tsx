@@ -31,12 +31,24 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  applicationName: "UNN Timbertech",
   title: {
-    default: "UNN Timbertech Pvt. Ltd. | Premium Plywood, Blockboard & Doors",
-    template: "%s | UNN Timbertech Pvt. Ltd.",
+    default: "UNN Timbertech",
+    template: "%s | UNN Timbertech",
   },
   description:
     "An ISO 9001:2015 company in Surat, Gujarat, India manufacturing Wuddsam Blockboard, Wuddsam Plywood, and UNN Doors with modern timber engineering technology.",
+  openGraph: {
+    type: "website",
+    siteName: "UNN Timbertech",
+    title: "UNN Timbertech",
+    description: "UNN Timbertech",
+  },
+  twitter: {
+    card: "summary",
+    title: "UNN Timbertech",
+    description: "UNN Timbertech",
+  },
   keywords: [
     "UNN Timbertech",
     "Wuddsam Plywood",
