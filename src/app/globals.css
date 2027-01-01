@@ -1,26 +1,89 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --navy: #28377f;
+  --navy-dark: #15245a;
+  --navy-deep: #0e1940;
+  --charcoal: #292a2c;
+  --off-white: #fafaf8;
+  --light-grey: #f3f4f5;
+  --border-grey: #e7e7e7;
+  --white: #ffffff;
+  --body-text: #666666;
+  --muted-text: #7a7d82;
+  --background: var(--white);
+  --foreground: var(--charcoal);
 }
 
 @theme inline {
+  --color-navy: #28377f;
+  --color-navy-dark: #15245a;
+  --color-navy-deep: #0e1940;
+  --color-charcoal: #292a2c;
+  --color-off-white: #fafaf8;
+  --color-light-grey: #f3f4f5;
+  --color-border-grey: #e7e7e7;
+  --color-body-text: #666666;
+  --color-muted-text: #7a7d82;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-barlow-condensed), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--white);
+    color: var(--charcoal);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--white);
+    color: var(--charcoal);
+    font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.005em;
+  }
+
+  nav,
+  button {
+    font-family: var(--font-barlow-condensed), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  ::selection {
+    background-color: #c5d0f0;
+    color: #15245a;
+  }
+
+  ::-moz-selection {
+    background-color: #c5d0f0;
+    color: #15245a;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Subtle architectural dot grid used in hero and callouts */
+.architectural-dots {
+  background-image: radial-gradient(rgba(40, 55, 127, 0.22) 1.25px, transparent 1.25px);
+  background-size: 16px 16px;
+}
+
+.architectural-dots-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1.25px, transparent 1.25px);
+  background-size: 18px 18px;
 }
